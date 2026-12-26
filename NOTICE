@@ -1,0 +1,12 @@
+TiRTC Device Example
+Copyright 2026 Shenzhen Tange AI Technology Co., Ltd. (Tange AI)
+
+This repository is licensed under the Apache License, Version 2.0 (see the
+root LICENSE file), except as noted below:
+
+- examples/wechat_voip_esp32c3/ (see examples/wechat_voip_esp32c3/LICENSE.txt):
+  Retains its original MIT License file without modification.
+- 3rd/: Contains prebuilt TiRTC SDK libraries, headers, and release archives
+  distributed by Tange AI for building and running the device demo on Linux
+  x86_64 and macOS arm64. Any third-party components bundled within those
+  prebuilt SDK libraries remain subject to their respective licenses.
